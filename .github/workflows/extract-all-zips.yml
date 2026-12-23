@@ -1,0 +1,30 @@
+name: Extract All ZIPs in Repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract all zip files
+        run: |
+          find . -name "*.zip" -not -path "./.git/*" | while read -r zipfile; do
+            dir=$(dirname "$zipfile")
+            base=$(basename "$zipfile" .zip)
+            unzip -o "$zipfile" -d "$dir/$base"
+          done
+
+      - name: Commit and push extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add .
+          git commit -m "Extract all ZIP files" || echo "Tidak ada perubahan"
+          git push
