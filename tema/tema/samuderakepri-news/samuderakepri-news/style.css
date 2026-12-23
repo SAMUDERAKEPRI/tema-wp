@@ -1,0 +1,17 @@
+/*
+Theme Name: SamuderaKepri News
+Theme URI: https://www.samuderakepri.co.id/
+Author: PT Media Samudera Kepri
+Author URI: https://www.samuderakepri.co.id/
+Description: Tema WordPress portal berita profesional dan investigasi untuk SamuderaKepri.co.id. Dilengkapi dukungan penuh untuk SK Header Manager, Samudera AdSense Manager, AI Auto Summary, FactSeal Blockchain Badge, Paywall, Dark Mode, dan tata letak responsif anti-CLS.
+Version: 2.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: samuderakepri-news
+Tags: news, editorial, two-columns, right-sidebar, custom-logo, featured-images, theme-options
+*/
+
+/* Stylesheet utama dimuat dari assets/css/main.css */
